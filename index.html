@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark" data-lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="KAF Logistics SARL – Transport routier, construction, nettoyage, commerce import-export à N'Djaména, Tchad.">
+  <meta name="keywords" content="KAF Logistics, transport, construction, nettoyage, import export, N'Djaména, Tchad">
+  <meta name="author" content="KAF LOGISTICS SARL">
+  <title>KAF LOGISTICS SARL – N'Djaména, Tchad</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&family=Noto+Sans+Arabic:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/sections.css">
+
+  <link rel="icon" type="image/jpeg" href="images/logo.jpeg">
+
+  <style>
+    /* --- Styles supplémentaires pour le logo en image --- */
+    .nav-logo {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        text-decoration: none;
+    }
+    .nav-logo-img {
+        height: 48px;
+        width: auto;
+        max-width: 48px;
+        border-radius: 8px;
+        object-fit: cover;
+    }
+    .footer-brand .nav-logo-img {
+        height: 42px;
+        max-width: 42px;
+    }
+    /* Ajustement pour mobile */
+    @media (max-width: 768px) {
+        .nav-logo-img {
+            height: 38px;
+            max-width: 38px;
+        }
+    }
+    /* Pour s'assurer que le texte du logo reste cohérent */
+    .logo-text {
+        display: flex;
+        flex-direction: column;
+        line-height: 1.2;
+    }
+    .logo-kaf {
+        font-size: 1.5rem;
+        font-weight: 700;
+        letter-spacing: 1px;
+        color: #D4A843;
+        font-family: 'Bebas Neue', sans-serif;
+    }
+    .logo-logistics {
+        font-size: 0.75rem;
+        font-weight: 500;
+        letter-spacing: 0.5px;
+        color: #e0e0e0;
+    }
+    [data-theme="light"] .logo-logistics {
+        color: #333;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">
+    <!-- Remplacement du SVG par l'image JPEG -->
+    <img src="images/about.jpeg" alt="KAF Logistics Logo" class="nav-logo-img">
+    <div class="logo-text">
+      <span class="logo-kaf">KAF</span>
+      <span class="logo-logistics">LOGISTICS SARL</span>
+    </div>
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="#hero"     data-i18n="nav_home">Accueil</a></li>
+    <li><a href="#services" data-i18n="nav_services">Services</a></li>
+    <li><a href="#about"    data-i18n="nav_about">À Propos</a></li>
+    <li><a href="#contact"  data-i18n="nav_contact">Contact</a></li>
+  </ul>
+
+  <div class="nav-controls">
+    <button class="lang-btn active" data-lang="fr" onclick="setLang('fr')">FR</button>
+    <button class="lang-btn"        data-lang="en" onclick="setLang('en')">EN</button>
+    <button class="lang-btn"        data-lang="ar" onclick="setLang('ar')">ع</button>
+    <button class="theme-btn" id="theme-btn" onclick="toggleTheme()">🌙</button>
+    <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-nav" id="mobile-nav">
+  <a href="#hero"     onclick="closeMobileNav()" data-i18n="nav_home">Accueil</a>
+  <a href="#services" onclick="closeMobileNav()" data-i18n="nav_services">Services</a>
+  <a href="#about"    onclick="closeMobileNav()" data-i18n="nav_about">À Propos</a>
+  <a href="#contact"  onclick="closeMobileNav()" data-i18n="nav_contact">Contact</a>
+</div>
+
+
+<!-- ===== HERO ===== -->
+<section id="hero">
+  <div class="hero-slideshow"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-particles"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">
+      <div class="badge-dot"></div>
+      <span data-i18n="hero_badge">Fondée en 2026 · N'Djaména, Tchad</span>
+    </div>
+    <h1 class="hero-title">
+      <span class="title-gold" data-i18n="hero_title1">KAF</span>
+      <span class="title-sub"  data-i18n="hero_title2">LOGISTICS</span>
+    </h1>
+    <p class="hero-desc" data-i18n="hero_desc">
+      Votre partenaire de confiance pour le transport de marchandises, la construction et les services multisectoriels en Afrique Centrale.
+    </p>
+    <div class="hero-cta">
+      <a href="#services" class="btn-primary">
+        <span data-i18n="hero_cta1">Nos Services</span>
+        <span>→</span>
+      </a>
+      <a href="#contact" class="btn-outline">
+        <span data-i18n="hero_cta2">Nous Contacter</span>
+      </a>
+    </div>
+  </div>
+
+  <button class="slide-arrow prev" onclick="prevSlide()" aria-label="Précédent">&#8249;</button>
+  <button class="slide-arrow next" onclick="nextSlide()" aria-label="Suivant">&#8250;</button>
+  <div class="slide-dots" role="tablist"></div>
+  <div class="slide-caption">
+    <div class="slide-caption-title"></div>
+    <div class="slide-caption-sub"></div>
+  </div>
+
+  <div class="ticker-wrap" aria-hidden="true">
+    <div class="ticker-track">
+      <div class="ticker-item"><span data-i18n="tick1">Gomme Arabique</span><span class="ticker-sep">◆</span></div>
+      <div class="ticker-item"><span data-i18n="tick2">Construction BTP</span><span class="ticker-sep">◆</span></div>
+      <div class="ticker-item"><span data-i18n="tick3">Nettoyage &amp; Entretien</span><span class="ticker-sep">◆</span></div>
+      <div class="ticker-item"><span data-i18n="tick4">Commerce Import-Export</span><span class="ticker-sep">◆</span></div>
+      <div class="ticker-item"><span data-i18n="tick5">Produits Agricoles</span><span class="ticker-sep">◆</span></div>
+      <div class="ticker-item"><span data-i18n="tick6">Négoce International</span><span class="ticker-sep">◆</span></div>
+      <div class="ticker-item"><span data-i18n="tick1">Transport Routier</span><span class="ticker-sep">◆</span></div>
+      <div class="ticker-item"><span data-i18n="tick2">Construction BTP</span><span class="ticker-sep">◆</span></div>
+      <div class="ticker-item"><span data-i18n="tick3">Nettoyage &amp; Entretien</span><span class="ticker-sep">◆</span></div>
+      <div class="ticker-item"><span data-i18n="tick4">Commerce Import-Export</span><span class="ticker-sep">◆</span></div>
+      <div class="ticker-item"><span data-i18n="tick5">Produits Agricoles</span><span class="ticker-sep">◆</span></div>
+      <div class="ticker-item"><span data-i18n="tick6">Négoce International</span><span class="ticker-sep">◆</span></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===== STATS ===== -->
+<div class="stats-bar">
+  <div class="stat-item">
+    <span class="stat-number" data-count="6" data-i18n="stat1_val">6+</span>
+    <span class="stat-label"  data-i18n="stat1_label">Secteurs d'activité</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-number" data-count="2026" data-year="1" data-i18n="stat2_val">2026</span>
+    <span class="stat-label"  data-i18n="stat2_label">Année de création</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-number" data-i18n="stat3_val">N'Djaména</span>
+    <span class="stat-label"  data-i18n="stat3_label">Siège social</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-number" data-i18n="stat4_val">24/7</span>
+    <span class="stat-label"  data-i18n="stat4_label">Disponibilité</span>
+  </div>
+</div>
+
+
+<!-- ===== SERVICES ===== -->
+<section id="services">
+  <div class="services-header reveal">
+    <div>
+      <div class="section-tag"  data-i18n="srv_tag">Nos Activités</div>
+      <h2 class="section-title" data-i18n="srv_title">Des Solutions <em>Complètes</em></h2>
+    </div>
+    <p class="section-desc" data-i18n="srv_desc">KAF Logistics SARL opère dans plusieurs secteurs stratégiques pour accompagner le développement économique du Tchad et de la région.</p>
+  </div>
+
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon">🚛</div>
+      <h3 class="service-title" data-i18n="s1_title">Transport Routier</h3>
+      <p class="service-desc"   data-i18n="s1_desc">Transport de marchandises sur tout le territoire tchadien et les pays limitrophes. Flotte fiable, équipes professionnelles et suivi en temps réel.</p>
+      <span class="service-code">H490202</span>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🏗️</div>
+      <h3 class="service-title" data-i18n="s2_title">Construction BTP</h3>
+      <p class="service-desc"   data-i18n="s2_desc">Construction de bâtiments complets, travaux publics et infrastructure. Rigueur, qualité et respect strict des délais garantis.</p>
+      <span class="service-code">F410200</span>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🧹</div>
+      <h3 class="service-title" data-i18n="s3_title">Nettoyage &amp; Services</h3>
+      <p class="service-desc"   data-i18n="s3_desc">Nettoyage industriel, entretien, jardinage et réhabilitation d'espaces professionnels et résidentiels partout à N'Djaména.</p>
+      <span class="service-code">N810002</span>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🌍</div>
+      <h3 class="service-title" data-i18n="s4_title">Commerce Import-Export</h3>
+      <p class="service-desc"   data-i18n="s4_desc">Commerce général import-export et représentation commerciale. Réseau de partenaires fiables à l'échelle nationale et internationale.</p>
+      <span class="service-code">COMMERCE</span>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🌾</div>
+      <h3 class="service-title" data-i18n="s5_title">Produits Agricoles</h3>
+      <p class="service-desc"   data-i18n="s5_desc">Transformation et commercialisation des produits agricoles et d'élevage. Valorisation des ressources et filières locales tchadiennes.</p>
+      <span class="service-code">AGRO</span>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🤝</div>
+      <h3 class="service-title" data-i18n="s6_title">Négoce International</h3>
+      <p class="service-desc"   data-i18n="s6_desc">Négoce et représentation commerciale internationale. Ouverture sur les marchés régionaux d'Afrique Centrale et au-delà.</p>
+      <span class="service-code">NÉGOCE</span>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===== ABOUT ===== -->
+<section id="about">
+  <div class="about-visual reveal">
+    <div class="about-frame">
+      <img src="images/about.jpeg" alt="KAF LOGISTICS">
+      <!-- <div class="about-frame-placeholder">🏢</div> -->
+    </div>
+    <div class="about-accent"></div>
+    <div class="about-badge">
+      <span class="badge-num">SARL</span>
+      <span class="badge-txt" data-i18n="badge_txt">Statut légal</span>
+    </div>
+  </div>
+
+  <div class="reveal">
+    <div class="section-tag"   data-i18n="about_tag">Qui Sommes-Nous</div>
+    <h2 class="section-title"  data-i18n="about_title">KAF Logistics, <em>Votre Partenaire</em></h2>
+    <p class="section-desc"    data-i18n="about_desc">Société à responsabilité limitée (SARL) enregistrée à N'Djaména en 2026, KAF Logistics est née de la volonté d'offrir des services logistiques et multisectoriels de qualité en Afrique Centrale.</p>
+    <ul class="about-list">
+      <li data-i18n="about_li1">Siège : Quartier Djambalbarh, N'Djaména</li>
+      <li data-i18n="about_li2">Création : 27 février 2026</li>
+      <li data-i18n="about_li3">Mode d'exploitation : Direct</li>
+      <li data-i18n="about_li4">6 secteurs d'activité couverts</li>
+      <li data-i18n="about_li5">Engagement qualité &amp; ponctualité</li>
+    </ul>
+    <a href="#contact" class="btn-primary" style="margin-top:28px;display:inline-flex;width:fit-content">
+      <span data-i18n="about_cta">Travailler Avec Nous</span>
+      <span>→</span>
+    </a>
+  </div>
+</section>
+
+
+<!-- ===== CONTACT ===== -->
+<section id="contact">
+  <div class="reveal">
+    <div class="section-tag"  data-i18n="contact_tag">Contactez-Nous</div>
+    <h2 class="section-title" data-i18n="contact_title">Parlons de <em>Votre Projet</em></h2>
+  </div>
+
+  <div class="contact-grid">
+
+    <div class="contact-info reveal">
+      <div class="contact-item">
+        <div class="contact-icon">📍</div>
+        <div>
+          <div class="c-label" data-i18n="c_addr">Adresse</div>
+          <div class="c-value">Quartier Djambalbarh<br>N'Djaména, Tchad</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">📞</div>
+        <div>
+          <div class="c-label" data-i18n="c_phone">Téléphone</div>
+          <div class="c-value"><a href="tel:+23566271103">+235 66 27 11 03 / +235 99 90 55 12</a></div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">✉️</div>
+        <div>
+          <div class="c-label" data-i18n="c_email">Email</div>
+          <div class="c-value"><a href="mailto:akarambe@kaflogistics.com">akarambe@kaflogistics.com</a></div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">🕐</div>
+        <div>
+          <div class="c-label"  data-i18n="c_hours">Disponibilité</div>
+          <div class="c-value"  data-i18n="c_hours_val">Lundi – Samedi : 07h00 – 18h00</div>
+        </div>
+      </div>
+
+      <div class="contact-map">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15604.144695611127!2d15.028395548808895!3d12.109676160111176!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x111961f93412c11d%3A0xa89bb7502c4d1dc9!2sDJAMBEL%20BAHR%2C%20N&#39;Djamena!5e0!3m2!1sfr!2std!4v1774536168377!5m2!1sfr!2std"
+          allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="KAF LOGISTICS – Localisation"></iframe>
+      </div>
+    </div>
+
+      <form id="contact-form" novalidate>
+        <div class="form-row">
+          <div class="form-group required">
+            <label class="form-label" for="f-name" data-i18n="f_name">Nom complet</label>
+            <input class="form-input" type="text" id="f-name" name="name" placeholder="Votre nom" autocomplete="name" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="f-phone" data-i18n="f_phone">Téléphone</label>
+            <input class="form-input" type="tel" id="f-phone" name="phone" placeholder="+235 ..." autocomplete="tel">
+          </div>
+        </div>
+
+        <div class="form-group required">
+          <label class="form-label" for="f-email" data-i18n="f_email">Email</label>
+          <input class="form-input" type="email" id="f-email" name="email" placeholder="votre@email.com" autocomplete="email" required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="f-service" data-i18n="f_service">Service demandé</label>
+          <select class="form-select" id="f-service" name="service">
+            <option value="" data-i18n-opt="fs0">Choisir un service...</option>
+            <option value="Transport Routier"      data-i18n-opt="fs1">Transport Routier</option>
+            <option value="Construction BTP"       data-i18n-opt="fs2">Construction BTP</option>
+            <option value="Nettoyage Entretien"    data-i18n-opt="fs3">Nettoyage &amp; Entretien</option>
+            <option value="Commerce Import-Export" data-i18n-opt="fs4">Commerce Import-Export</option>
+            <option value="Produits Agricoles"     data-i18n-opt="fs5">Produits Agricoles</option>
+            <option value="Negoce International"   data-i18n-opt="fs6">Négoce International</option>
+            <option value="Autre"                  data-i18n-opt="fs7">Autre / Renseignement</option>
+          </select>
+        </div>
+
+        <div class="form-group required">
+          <label class="form-label" for="f-msg" data-i18n="f_msg">Message</label>
+          <textarea class="form-textarea" id="f-msg" name="message" placeholder="Décrivez votre besoin..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit" id="btn-submit">
+          <span data-i18n="f_send">Envoyer le Message</span>
+        </button>
+
+        <div id="form-status" class="form-status" role="alert"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="#hero" class="nav-logo" style="margin-bottom:8px">
+        <img src="images/about.jpeg" alt="KAF Logistics Logo" class="nav-logo-img">
+        <div class="logo-text">
+          <span class="logo-kaf">KAF</span>
+          <span class="logo-logistics">LOGISTICS SARL</span>
+        </div>
+      </a>
+      <p data-i18n="footer_desc">Votre partenaire logistique et multisectoriel de confiance en Afrique Centrale. Qualité, fiabilité et professionnalisme depuis 2026.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4 data-i18n="footer_nav">Navigation</h4>
+      <ul>
+        <li><a href="#hero"     data-i18n="nav_home">Accueil</a></li>
+        <li><a href="#services" data-i18n="nav_services">Services</a></li>
+        <li><a href="#about"    data-i18n="nav_about">À Propos</a></li>
+        <li><a href="#contact"  data-i18n="nav_contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4 data-i18n="footer_srv">Services</h4>
+      <ul>
+        <li><a href="#services" data-i18n="s1_title">Transport Routier</a></li>
+        <li><a href="#services" data-i18n="s2_title">Construction BTP</a></li>
+        <li><a href="#services" data-i18n="s3_title">Nettoyage</a></li>
+        <li><a href="#services" data-i18n="s4_title">Import-Export</a></li>
+        <li><a href="#services" data-i18n="s6_title">Négoce</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4 data-i18n="footer_info">Informations</h4>
+      <ul>
+        <li><a href="tel:+23566271103">+235 66 27 11 03 / +235 99 90 55 12</a></li>
+        <li><a href="mailto:akarambe@kaflogistics.com">akarambe@kaflogistics.com</a></li>
+        <li><a>Djambalbarh, N'Djaména</a></li>
+        <li><a>République du Tchad</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 <span>KAF LOGISTICS SARL</span>. <span data-i18n="footer_rights">Tous droits réservés.</span></p>
+    <p data-i18n="footer_made">Conçu pour le Tchad 🇹🇩</p>
+  </div>
+</footer>
+
+<button id="scroll-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Retour en haut">↑</button>
+
+<!-- Scripts -->
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+<script src="js/contact.js"></script>
+
+</body>
+</html>

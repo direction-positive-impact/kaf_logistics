@@ -1,0 +1,35 @@
+# KAF LOGISTICS — Configuration LWS Apache
+Options -Indexes
+ServerSignature Off
+
+# Cache statique
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpeg      "access plus 1 month"
+  ExpiresByType image/png       "access plus 1 month"
+  ExpiresByType image/svg+xml   "access plus 1 month"
+  ExpiresByType text/css        "access plus 1 week"
+  ExpiresByType application/javascript "access plus 1 week"
+</IfModule>
+
+# Compression GZIP
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript text/plain
+</IfModule>
+
+# Sécurité headers
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set X-XSS-Protection "1; mode=block"
+  Header always set Referrer-Policy "no-referrer-when-downgrade"
+</IfModule>
+
+# Protéger le dossier logs
+<FilesMatch "\.(log)$">
+  Order Allow,Deny
+  Deny from all
+</FilesMatch>
+
+# Page d'erreur personnalisée (optionnel)
+# ErrorDocument 404 /index.html

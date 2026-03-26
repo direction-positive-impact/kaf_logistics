@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&family=Noto+Sans+Arabic:wght@300;400;600;700&display=swap');
+:root {
+  --gold:#D4A843;--gold-light:#F0C96A;--gold-dark:#A87E2A;--gray:#8A8A8A;
+  --bg:#0D0D0D;--bg2:#141414;--bg3:#1C1C1C;--surface:#1E1E1E;--surface2:#272727;
+  --text:#F5F5F0;--text2:#B8B8B0;--text3:#7A7A72;--border:rgba(212,168,67,0.15);
+  --shadow:rgba(0,0,0,0.6);--nav-bg:rgba(13,13,13,0.92);--card-bg:#1A1A1A;
+  --section-pad:100px 5%;--nav-height:70px;--transition:0.3s ease;
+}
+[data-theme="light"] {
+  --bg:#F8F5EF;--bg2:#F0EDE5;--bg3:#E8E3D8;--surface:#FFF;--surface2:#F2EFE8;
+  --text:#1A1A1A;--text2:#4A4A42;--text3:#888880;--border:rgba(168,126,42,0.2);
+  --shadow:rgba(0,0,0,0.12);--nav-bg:rgba(248,245,239,0.95);--card-bg:#FFF;
+}
+[data-lang="ar"]{direction:rtl;}
+[data-lang="ar"] body,[data-lang="ar"] h1,[data-lang="ar"] h2{font-family:'Noto Sans Arabic',sans-serif!important;}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Outfit',sans-serif;background:var(--bg);color:var(--text);transition:background .4s,color .4s;overflow-x:hidden;line-height:1.6;}
+img{max-width:100%;display:block;}a{text-decoration:none;color:inherit;}ul{list-style:none;}button{cursor:pointer;border:none;outline:none;background:none;}
