@@ -12,7 +12,7 @@ const TRANSLATIONS = {
     nav_contact:  "Contact",
 
     /* HERO */
-    hero_badge:  "Fondée en 2026 · N'Djaména, Tchad",
+    hero_badge:  "Fondée en 2017 · N'Djaména, Tchad",
     hero_title1: "KAF",
     hero_title2: "LOGISTICS",
     hero_desc:   "Votre partenaire de confiance pour le transport de marchandises, la construction et les services multisectoriels en Afrique Centrale.",
@@ -30,7 +30,7 @@ const TRANSLATIONS = {
     /* STATS */
     stat1_val:   "6+",
     stat1_label: "Secteurs d'activité",
-    stat2_val:   "2026",
+    stat2_val:   "2017",
     stat2_label: "Année de création",
     stat3_val:   "N'Djaména",
     stat3_label: "Siège social",
@@ -73,10 +73,10 @@ const TRANSLATIONS = {
     /* ABOUT */
     about_tag:   "Qui Sommes-Nous",
     about_title: "KAF Logistics, <em>Votre Partenaire</em>",
-    about_desc:  "Société à responsabilité limitée (SARL) enregistrée à N'Djaména en 2026, KAF Logistics est née de la volonté d'offrir des services logistiques et multisectoriels de qualité en Afrique Centrale.",
+    about_desc:  "Société à responsabilité limitée (SARL) enregistrée à N'Djaména en 2017, KAF Logistics est née de la volonté d'offrir des services logistiques et multisectoriels de qualité en Afrique Centrale.",
     badge_txt:   "Statut légal",
     about_li1:   "Siège : Quartier Djambalbarh, N'Djaména",
-    about_li2:   "Création : 27 février 2026",
+    about_li2:   "Création : janvier 2017",
     about_li3:   "Mode d'exploitation : Direct",
     about_li4:   "6 secteurs d'activité couverts",
     about_li5:   "Engagement qualité & ponctualité",
@@ -113,7 +113,7 @@ const TRANSLATIONS = {
     form_invalid: "Veuillez remplir tous les champs obligatoires.",
 
     /* FOOTER */
-    footer_desc:   "Votre partenaire logistique et multisectoriel de confiance en Afrique Centrale. Qualité, fiabilité et professionnalisme depuis 2026.",
+    footer_desc:   "Votre partenaire logistique et multisectoriel de confiance en Afrique Centrale. Qualité, fiabilité et professionnalisme depuis 2017.",
     footer_nav:    "Navigation",
     footer_srv:    "Services",
     footer_info:   "Informations",
@@ -127,7 +127,7 @@ const TRANSLATIONS = {
     nav_about:    "About",
     nav_contact:  "Contact",
 
-    hero_badge:  "Founded 2026 · N'Djamena, Chad",
+    hero_badge:  "Founded 2017 · N'Djamena, Chad",
     hero_title1: "KAF",
     hero_title2: "LOGISTICS",
     hero_desc:   "Your trusted partner for freight transport, construction, and multi-sector services across Central Africa.",
@@ -142,7 +142,7 @@ const TRANSLATIONS = {
     tick6: "International Trading",
 
     stat1_val: "6+", stat1_label: "Business sectors",
-    stat2_val: "2026", stat2_label: "Year founded",
+    stat2_val: "2017", stat2_label: "Year founded",
     stat3_val: "N'Djamena", stat3_label: "Headquarters",
     stat4_val: "24/7", stat4_label: "Availability",
 
@@ -168,10 +168,10 @@ const TRANSLATIONS = {
 
     about_tag:   "About Us",
     about_title: "KAF Logistics, <em>Your Partner</em>",
-    about_desc:  "A limited liability company registered in N'Djamena in 2026, KAF Logistics was born from the ambition to offer quality logistics and multi-sector services in Central Africa.",
+    about_desc:  "A limited liability company registered in N'Djamena in 2017, KAF Logistics was born from the ambition to offer quality logistics and multi-sector services in Central Africa.",
     badge_txt:   "Legal status",
     about_li1:   "HQ: Djambalbarh District, N'Djamena",
-    about_li2:   "Founded: February 27, 2026",
+    about_li2:   "Founded: January , 2017",
     about_li3:   "Operating mode: Direct",
     about_li4:   "6 business sectors covered",
     about_li5:   "Commitment to quality & timeliness",
@@ -195,7 +195,7 @@ const TRANSLATIONS = {
     form_error:   "✗ An error occurred. Please try again or call us directly.",
     form_invalid: "Please fill in all required fields.",
 
-    footer_desc: "Your trusted logistics and multi-sector partner in Central Africa. Quality, reliability and professionalism since 2026.",
+    footer_desc: "Your trusted logistics and multi-sector partner in Central Africa. Quality, reliability and professionalism since 2017.",
     footer_nav: "Navigation", footer_srv: "Services", footer_info: "Information",
     footer_rights: "All rights reserved.", footer_made: "Made for Chad 🇹🇩",
   },
@@ -206,7 +206,7 @@ const TRANSLATIONS = {
     nav_about:    "من نحن",
     nav_contact:  "اتصل بنا",
 
-    hero_badge:  "تأسست عام 2026 · نجامينا، تشاد",
+    hero_badge:  "تأسست عام 2017 · نجامينا، تشاد",
     hero_title1: "KAF",
     hero_title2: "LOGISTICS",
     hero_desc:   "شريككم الموثوق لنقل البضائع والبناء والخدمات المتعددة القطاعات في وسط أفريقيا.",
@@ -221,7 +221,7 @@ const TRANSLATIONS = {
     tick6: "التجارة الدولية",
 
     stat1_val: "+6", stat1_label: "قطاعات النشاط",
-    stat2_val: "2026", stat2_label: "سنة التأسيس",
+    stat2_val: "2017", stat2_label: "سنة التأسيس",
     stat3_val: "نجامينا", stat3_label: "المقر الرئيسي",
     stat4_val: "24/7", stat4_label: "متاح دائماً",
 
@@ -253,10 +253,10 @@ const TRANSLATIONS = {
 
     about_tag:   "من نحن",
     about_title: "KAF للخدمات اللوجستية، <em>شريككم</em>",
-    about_desc:  "شركة ذات مسؤولية محدودة مسجلة في نجامينا عام 2026، ولدت KAF Logistics من الرغبة في تقديم خدمات لوجستية ومتعددة القطاعات عالية الجودة في وسط أفريقيا.",
+    about_desc:  "شركة ذات مسؤولية محدودة مسجلة في نجامينا عام 2017، ولدت KAF Logistics من الرغبة في تقديم خدمات لوجستية ومتعددة القطاعات عالية الجودة في وسط أفريقيا.",
     badge_txt:   "الوضع القانوني",
     about_li1:   "المقر: حي جامبالبار، نجامينا",
-    about_li2:   "التأسيس: 27 فبراير 2026",
+    about_li2:   "التأسيس:  فبراير 2017",
     about_li3:   "طريقة الاستغلال: مباشر",
     about_li4:   "6 قطاعات نشاط مغطاة",
     about_li5:   "التزام بالجودة والدقة في المواعيد",
@@ -280,7 +280,7 @@ const TRANSLATIONS = {
     form_error:   "✗ حدث خطأ. يرجى المحاولة مرة أخرى أو الاتصال بنا مباشرة.",
     form_invalid: "يرجى ملء جميع الحقول المطلوبة.",
 
-    footer_desc: "شريككم الموثوق في الخدمات اللوجستية والمتعددة القطاعات في وسط أفريقيا منذ 2026.",
+    footer_desc: "شريككم الموثوق في الخدمات اللوجستية والمتعددة القطاعات في وسط أفريقيا منذ 202.",
     footer_nav: "التنقل", footer_srv: "الخدمات", footer_info: "معلومات",
     footer_rights: "جميع الحقوق محفوظة.", footer_made: "صُنع من أجل تشاد 🇹🇩",
   }

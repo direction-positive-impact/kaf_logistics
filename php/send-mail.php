@@ -9,9 +9,9 @@
 /* ====================================================
    CONFIGURATION — À ADAPTER
    ==================================================== */
-define('MAIL_TO',        'anta.karambe@gmail.com');
+define('MAIL_TO',        'akarambe@kaflogistics.com');
 define('MAIL_FROM_NAME', 'KAF LOGISTICS SARL – Site Web');
-define('MAIL_FROM',      'noreply@kaf-logistics.td');  /* Votre domaine LWS */
+define('MAIL_FROM',      'akarambe@kaflogistics.com');  /* Votre domaine LWS */
 define('SITE_NAME',      'KAF LOGISTICS SARL');
 define('SITE_URL',       'https://kaf-logistics.td');
 

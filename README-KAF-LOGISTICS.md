@@ -88,4 +88,4 @@ Via FTP (FileZilla) :
 ✅ 100% Responsive mobile
 ✅ Navigation active par section
 
-KAF LOGISTICS SARL — N'Djaména, Tchad — 2026
+KAF LOGISTICS SARL — N'Djaména, Tchad — 2017
