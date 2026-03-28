@@ -374,9 +374,28 @@ document.addEventListener('DOMContentLoaded', () => {
   setTimeout(triggerReveal, 300);
 });
 
+
+
 // Expose functions globally
 window.toggleTheme = toggleTheme;
 window.toggleMenu = toggleMenu;
 window.closeMobileNav = closeMobileNav;
 window.nextSlide = nextSlide;
 window.prevSlide = prevSlide;
+
+// Ajoutez ce code à la fin de main.js pour les fonctions globales
+window.openServiceModal = function() {
+  const modal = document.getElementById('service-modal');
+  if (modal) {
+    modal.classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
+};
+
+window.closeServiceModal = function() {
+  const modal = document.getElementById('service-modal');
+  if (modal) {
+    modal.classList.remove('active');
+    document.body.style.overflow = '';
+  }
+};

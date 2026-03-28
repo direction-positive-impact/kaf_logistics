@@ -23,7 +23,6 @@
 <body>
 
 <!-- ===== NAVBAR ===== -->
-<!-- ===== NAVBAR ===== -->
 <nav id="navbar">
   <a href="#hero" class="nav-logo">
     <img src="images/about.jpeg" alt="KAF Logistics Logo" class="nav-logo-img">
@@ -47,20 +46,16 @@
     <button class="theme-btn" id="theme-btn" onclick="toggleTheme()">🌙</button>
   </div>
   
-  <!-- Hamburger button - maintenant en dehors de nav-controls -->
   <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu">
     <span></span><span></span><span></span>
   </button>
 </nav>
 
-<!-- Mobile Navigation Menu with Controls -->
 <div class="mobile-nav" id="mobile-nav">
   <a href="#hero" onclick="closeMobileNav()" data-i18n="nav_home">Accueil</a>
   <a href="#services" onclick="closeMobileNav()" data-i18n="nav_services">Services</a>
   <a href="#about" onclick="closeMobileNav()" data-i18n="nav_about">À Propos</a>
   <a href="#contact" onclick="closeMobileNav()" data-i18n="nav_contact">Contact</a>
-  
-  <!-- Controls inside mobile menu -->
   <div class="mobile-controls">
     <button class="lang-btn active" data-lang="fr" onclick="setLang('fr'); closeMobileNav()">FR</button>
     <button class="lang-btn" data-lang="en" onclick="setLang('en'); closeMobileNav()">EN</button>
@@ -78,7 +73,7 @@
   <div class="hero-content">
     <div class="hero-badge">
       <div class="badge-dot"></div>
-      <span data-i18n="hero_badge">Fondée en 2017 · N'Djaména, Tchad</span>
+      <span data-i18n="hero_badge">Fondée en Janvier 2017 · N'Djaména, Tchad</span>
     </div>
     <h1 class="hero-title">
       <span class="title-gold" data-i18n="hero_title1">KAF</span>
@@ -161,31 +156,28 @@
       <p class="service-desc" data-i18n="s4_desc">Commerce général import-export et représentation commerciale. Réseau de partenaires fiables à l'échelle nationale et internationale.</p>
       <span class="service-code">COMMERCE</span>
     </div>
+    
     <div class="service-card">
       <div class="service-icon">🌾</div>
       <h3 class="service-title" data-i18n="s5_title">Produits Agricoles</h3>
       <p class="service-desc" data-i18n="s5_desc">Transformation et commercialisation des produits agricoles et d'élevage. Valorisation des ressources et filières locales tchadiennes.</p>
       <span class="service-code">AGRO</span>
     </div>
-    <div class="service-card">
-      <div class="service-icon">🧹</div>
-      <h3 class="service-title" data-i18n="s3_title">Nettoyage &amp; Services</h3>
-      <p class="service-desc" data-i18n="s3_desc">Nettoyage industriel, entretien, jardinage et réhabilitation d'espaces professionnels et résidentiels partout à N'Djaména.</p>
-      <span class="service-code">N810002</span>
-    </div>
     
     <div class="service-card">
-      <div class="service-icon">🤝</div>
+      <div class="service-icon">📊</div>
       <h3 class="service-title" data-i18n="s6_title">Négoce International</h3>
       <p class="service-desc" data-i18n="s6_desc">Négoce et représentation commerciale internationale. Ouverture sur les marchés régionaux d'Afrique Centrale et au-delà.</p>
       <span class="service-code">NÉGOCE</span>
     </div>
+
     <div class="service-card">
       <div class="service-icon">🚛</div>
       <h3 class="service-title" data-i18n="s1_title">Transport Routier</h3>
       <p class="service-desc" data-i18n="s1_desc">Transport de marchandises sur tout le territoire tchadien et les pays limitrophes. Flotte fiable, équipes professionnelles et suivi en temps réel.</p>
       <span class="service-code">H490202</span>
     </div>
+    
     <div class="service-card">
       <div class="service-icon">🏗️</div>
       <h3 class="service-title" data-i18n="s2_title">Construction BTP</h3>
@@ -193,8 +185,151 @@
       <span class="service-code">F410200</span>
     </div>
     
-  </div>
+    <div class="service-card service-card-premium" id="prestation-card">
+      <div class="service-icon">🤝</div>
+      <h3 class="service-title" data-i18n="s3_title">Prestations de Services</h3>
+      <p class="service-desc" data-i18n="s3_desc">Mise à disposition de personnel qualifié, recrutement pour compte d'entreprises, services de nettoyage, mise en relation avec les administrations et accompagnement personnalisé.</p>
+      <span class="service-code">PRESTA</span>
+      <button class="service-details-btn" id="openModalBtn">
+        <span data-i18n="s3_btn">Découvrir nos prestations</span>
+        <span>→</span>
+      </button>
+    </div>
+    
+      </div>
 </section>
+
+<!-- MODAL Prestations de Services -->
+<div id="service-modal" class="service-modal">
+  <div class="service-modal-content">
+    <div class="service-modal-header">
+      <h2>🤝 <span data-i18n="modal_title">Prestations de Services</span></h2>
+      <button class="modal-close" id="closeModalBtn">&times;</button>
+    </div>
+    <div class="service-modal-body">
+      
+      <div class="modal-service-section">
+        <h3><span data-i18n="modal_section1_title">👥 Mise à Disposition de Personnel</span></h3>
+        <p class="section-intro" data-i18n="modal_section1_desc">Nous mettons à disposition de votre entreprise du personnel qualifié et expérimenté pour vos besoins temporaires ou permanents.</p>
+        <div class="modal-services-grid">
+          <div class="modal-service-item">
+            <div class="modal-service-icon">👨‍💼</div>
+            <div><h4 data-i18n="modal_service1_1">Personnel Administratif</h4><p data-i18n="modal_service1_1_desc">Secrétaires, assistants, comptables, gestionnaires, réceptionnistes.</p></div>
+          </div>
+          <div class="modal-service-item">
+            <div class="modal-service-icon">🔧</div>
+            <div><h4 data-i18n="modal_service1_2">Personnel Technique</h4><p data-i18n="modal_service1_2_desc">Électriciens, plombiers, techniciens de maintenance, agents d'entretien qualifiés.</p></div>
+          </div>
+          <div class="modal-service-item">
+            <div class="modal-service-icon">🛡️</div>
+            <div><h4 data-i18n="modal_service1_3">Agents de Sécurité</h4><p data-i18n="modal_service1_3_desc">Surveillance, gardiennage, contrôle d'accès, agents formés et certifiés.</p></div>
+          </div>
+          <div class="modal-service-item">
+            <div class="modal-service-icon">📦</div>
+            <div><h4 data-i18n="modal_service1_4">Personnel Logistique</h4><p data-i18n="modal_service1_4_desc">Magasiniers, caristes, préparateurs de commandes, manutentionnaires.</p></div>
+          </div>
+          <div class="modal-service-item">
+            <div class="modal-service-icon">🧹</div>
+            <div><h4 data-i18n="modal_service1_5">Personnel de Nettoyage</h4><p data-i18n="modal_service1_5_desc">Agents d'entretien, femmes de ménage, techniciens de surface.</p></div>
+          </div>
+          <div class="modal-service-item">
+            <div class="modal-service-icon">🚛</div>
+            <div><h4 data-i18n="modal_service1_6">Personnel de Transport</h4><p data-i18n="modal_service1_6_desc">Chauffeurs poids lourds, livreurs, convoyeurs.</p></div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="modal-service-section">
+        <h3><span data-i18n="modal_section2_title">📋 Recrutement pour Compte d'Entreprises</span></h3>
+        <p class="section-intro" data-i18n="modal_section2_desc">Nous prenons en charge l'intégralité de votre processus de recrutement.</p>
+        <div class="modal-services-grid">
+          <div class="modal-service-item">
+            <div class="modal-service-icon">🔍</div>
+            <div><h4 data-i18n="modal_service2_1">Recherche & Sourcing</h4><p data-i18n="modal_service2_1_desc">Identification et sourcing de candidats qualifiés.</p></div>
+          </div>
+          <div class="modal-service-item">
+            <div class="modal-service-icon">📝</div>
+            <div><h4 data-i18n="modal_service2_2">Présélection & Évaluation</h4><p data-i18n="modal_service2_2_desc">Analyse des CV, tests de compétences, entretiens.</p></div>
+          </div>
+          <div class="modal-service-item">
+            <div class="modal-service-icon">🎯</div>
+            <div><h4 data-i18n="modal_service2_3">Mise en Relation</h4><p data-i18n="modal_service2_3_desc">Présentation des candidats et organisation des entretiens.</p></div>
+          </div>
+          <div class="modal-service-item">
+            <div class="modal-service-icon">📄</div>
+            <div><h4 data-i18n="modal_service2_4">Gestion Administrative</h4><p data-i18n="modal_service2_4_desc">Contrats de travail, formalités administratives.</p></div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="modal-service-section">
+        <h3><span data-i18n="modal_section3_title">🏛️ Mise en Relation avec les Administrations</span></h3>
+        <p class="section-intro" data-i18n="modal_section3_desc">Nous facilitons vos démarches avec les institutions publiques et privées.</p>
+        <div class="modal-services-grid">
+          <div class="modal-service-item">
+            <div class="modal-service-icon">📋</div>
+            <div><h4 data-i18n="modal_service3_1">Accompagnement Administratif</h4><p data-i18n="modal_service3_1_desc">Assistance auprès des ministères, mairies et institutions.</p></div>
+          </div>
+          <div class="modal-service-item">
+            <div class="modal-service-icon">🤝</div>
+            <div><h4 data-i18n="modal_service3_2">Mise en Relation B2B & B2G</h4><p data-i18n="modal_service3_2_desc">Création de partenariats stratégiques.</p></div>
+          </div>
+          <div class="modal-service-item">
+            <div class="modal-service-icon">📄</div>
+            <div><h4 data-i18n="modal_service3_3">Gestion Documentaire</h4><p data-i18n="modal_service3_3_desc">Traitement des dossiers, suivi des procédures.</p></div>
+          </div>
+          <div class="modal-service-item">
+            <div class="modal-service-icon">⚡</div>
+            <div><h4 data-i18n="modal_service3_4">Représentation & Intermédiation</h4><p data-i18n="modal_service3_4_desc">Représentation auprès des institutions.</p></div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="modal-service-section">
+        <h3><span data-i18n="modal_section4_title">🧹 Services de Nettoyage</span></h3>
+        <p class="section-intro" data-i18n="modal_section4_desc">Des prestations de nettoyage professionnel adaptées à tous vos espaces.</p>
+        <div class="modal-services-grid">
+          <div class="modal-service-item">
+            <div class="modal-service-icon">🏢</div>
+            <div><h4 data-i18n="modal_service4_1">Nettoyage Industriel</h4><p data-i18n="modal_service4_1_desc">Usines, entrepôts, sites de production.</p></div>
+          </div>
+          <div class="modal-service-item">
+            <div class="modal-service-icon">🏬</div>
+            <div><h4 data-i18n="modal_service4_2">Nettoyage Commercial</h4><p data-i18n="modal_service4_2_desc">Bureaux, commerces, banques, hôtels.</p></div>
+          </div>
+          <div class="modal-service-item">
+            <div class="modal-service-icon">🏠</div>
+            <div><h4 data-i18n="modal_service4_3">Nettoyage Résidentiel</h4><p data-i18n="modal_service4_3_desc">Appartements, villas, résidences.</p></div>
+          </div>
+          <div class="modal-service-item">
+            <div class="modal-service-icon">🌿</div>
+            <div><h4 data-i18n="modal_service4_4">Jardinage & Espaces Verts</h4><p data-i18n="modal_service4_4_desc">Tonte, taille, élagage, entretien paysager.</p></div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="modal-service-section availability-section">
+        <h3><span data-i18n="modal_section5_title">⭐ Nos Engagements</span></h3>
+        <div class="availability-grid">
+          <div class="availability-item"><span class="availability-icon">🕐</span><div><strong data-i18n="modal_engage1_title">Disponibilité 24h/24 - 7j/7</strong><p data-i18n="modal_engage1_desc">Service d'astreinte permanent.</p></div></div>
+          <div class="availability-item"><span class="availability-icon">✓</span><div><strong data-i18n="modal_engage2_title">Personnel Qualifié & Formé</strong><p data-i18n="modal_engage2_desc">Agents rigoureusement sélectionnés et formés.</p></div></div>
+          <div class="availability-item"><span class="availability-icon">📊</span><div><strong data-i18n="modal_engage3_title">Suivi Personnalisé</strong><p data-i18n="modal_engage3_desc">Un interlocuteur dédié.</p></div></div>
+          <div class="availability-item"><span class="availability-icon">🔒</span><div><strong data-i18n="modal_engage4_title">Assurance & Conformité</strong><p data-i18n="modal_engage4_desc">Assurance responsabilité civile.</p></div></div>
+          <div class="availability-item"><span class="availability-icon">⚡</span><div><strong data-i18n="modal_engage5_title">Réactivité</strong><p data-i18n="modal_engage5_desc">Intervention rapide sous 24h.</p></div></div>
+          <div class="availability-item"><span class="availability-icon">📈</span><div><strong data-i18n="modal_engage6_title">Solutions Sur-Mesure</strong><p data-i18n="modal_engage6_desc">Prestations adaptées à vos besoins.</p></div></div>
+        </div>
+      </div>
+      
+      <div class="modal-contact">
+        <a href="#contact" class="btn-primary" id="modalContactBtn">
+          <span data-i18n="modal_btn">Demander un devis gratuit</span>
+          <span>→</span>
+        </a>
+        <p class="modal-contact-note" data-i18n="modal_note">Nous vous répondons sous 24h</p>
+      </div>
+    </div>
+  </div>
+</div>
 
 <!-- ===== ABOUT ===== -->
 <section id="about">
@@ -212,7 +347,7 @@
   <div class="reveal">
     <div class="section-tag" data-i18n="about_tag">Qui Sommes-Nous</div>
     <h2 class="section-title" data-i18n="about_title">KAF Logistics, <em>Votre Partenaire</em></h2>
-    <p class="section-desc" data-i18n="about_desc">Société à responsabilité limitée (SARL) enregistrée à N'Djaména en 2017, KAF Logistics est née de la volonté d'offrir des services logistiques et multisectoriels de qualité en Afrique Centrale.</p>
+    <p class="section-desc" data-i18n="about_desc">Société à responsabilité limitée (SARL) enregistrée à N'Djaména en Janvier 2017, KAF Logistics est née de la volonté d'offrir des services logistiques et multisectoriels de qualité en Afrique Centrale.</p>
     <ul class="about-list">
       <li data-i18n="about_li1">Siège : Quartier Djambalbarh, N'Djaména</li>
       <li data-i18n="about_li2">Création : Janvier 2017</li>
@@ -264,13 +399,8 @@
           <div class="c-value" data-i18n="c_hours_val">Lundi – Samedi : 07h00 – 18h00</div>
         </div>
       </div>
-
       <div class="contact-map">
-        <iframe
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15604.144695611127!2d15.028395548808895!3d12.109676160111176!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x111961f93412c11d%3A0xa89bb7502c4d1dc9!2sDJAMBEL%20BAHR%2C%20N&#39;Djamena!5e0!3m2!1sfr!2std!4v1774536168377!5m2!1sfr!2std"
-          allowfullscreen="" loading="lazy"
-          referrerpolicy="no-referrer-when-downgrade"
-          title="KAF LOGISTICS – Localisation"></iframe>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15604.144695611127!2d15.028395548808895!3d12.109676160111176!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x111961f93412c11d%3A0xa89bb7502c4d1dc9!2sDJAMBEL%20BAHR%2C%20N&#39;Djamena!5e0!3m2!1sfr!2std!4v1774536168377!5m2!1sfr!2std" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="KAF LOGISTICS – Localisation"></iframe>
       </div>
     </div>
 
@@ -286,35 +416,30 @@
             <input class="form-input" type="tel" id="f-phone" name="phone" placeholder="+235 ..." autocomplete="tel">
           </div>
         </div>
-
         <div class="form-group required">
           <label class="form-label" for="f-email" data-i18n="f_email">Email</label>
           <input class="form-input" type="email" id="f-email" name="email" placeholder="votre@email.com" autocomplete="email" required>
         </div>
-
         <div class="form-group">
           <label class="form-label" for="f-service" data-i18n="f_service">Service demandé</label>
           <select class="form-select" id="f-service" name="service">
             <option value="" data-i18n-opt="fs0">Choisir un service...</option>
             <option value="Transport Routier" data-i18n-opt="fs1">Transport Routier</option>
             <option value="Construction BTP" data-i18n-opt="fs2">Construction BTP</option>
-            <option value="Nettoyage Entretien" data-i18n-opt="fs3">Nettoyage &amp; Entretien</option>
+            <option value="Prestations de Services" data-i18n-opt="fs3">Prestations de Services</option>
             <option value="Commerce Import-Export" data-i18n-opt="fs4">Commerce Import-Export</option>
             <option value="Produits Agricoles" data-i18n-opt="fs5">Produits Agricoles</option>
             <option value="Negoce International" data-i18n-opt="fs6">Négoce International</option>
             <option value="Autre" data-i18n-opt="fs7">Autre / Renseignement</option>
           </select>
         </div>
-
         <div class="form-group required">
           <label class="form-label" for="f-msg" data-i18n="f_msg">Message</label>
           <textarea class="form-textarea" id="f-msg" name="message" placeholder="Décrivez votre besoin..." required></textarea>
         </div>
-
         <button type="submit" class="btn-submit" id="btn-submit">
           <span data-i18n="f_send">Envoyer le Message</span>
         </button>
-
         <div id="form-status" class="form-status" role="alert"></div>
       </form>
     </div>
@@ -332,9 +457,8 @@
           <span class="logo-logistics">LOGISTICS SARL</span>
         </div>
       </a>
-      <p data-i18n="footer_desc">Votre partenaire logistique et multisectoriel de confiance en Afrique Centrale. Qualité, fiabilité et professionnalisme depuis 2017.</p>
+      <p data-i18n="footer_desc">Votre partenaire logistique et multisectoriel de confiance en Afrique Centrale. Qualité, fiabilité et professionnalisme depuis Janvier 2017.</p>
     </div>
-
     <div class="footer-col">
       <h4 data-i18n="footer_nav">Navigation</h4>
       <ul>
@@ -344,18 +468,16 @@
         <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
       </ul>
     </div>
-
     <div class="footer-col">
       <h4 data-i18n="footer_srv">Services</h4>
       <ul>
         <li><a href="#services" data-i18n="s1_title">Transport Routier</a></li>
         <li><a href="#services" data-i18n="s2_title">Construction BTP</a></li>
-        <li><a href="#services" data-i18n="s3_title">Nettoyage</a></li>
+        <li><a href="#services" data-i18n="s3_title">Prestations de Services</a></li>
         <li><a href="#services" data-i18n="s4_title">Import-Export</a></li>
         <li><a href="#services" data-i18n="s6_title">Négoce</a></li>
       </ul>
     </div>
-
     <div class="footer-col">
       <h4 data-i18n="footer_info">Informations</h4>
       <ul>
@@ -366,19 +488,65 @@
       </ul>
     </div>
   </div>
-
   <div class="footer-bottom">
-    <p>© 2017 <span>KAF LOGISTICS SARL</span>. <span data-i18n="footer_rights">Tous droits réservés.</span></p>
+    <p>© 2017-2026 <span>KAF LOGISTICS SARL</span>. <span data-i18n="footer_rights">Tous droits réservés.</span></p>
     <p data-i18n="footer_made">Conçu pour le Tchad 🇹🇩</p>
   </div>
 </footer>
 
 <button id="scroll-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Retour en haut">↑</button>
 
-<!-- Scripts -->
 <script src="js/i18n.js"></script>
 <script src="js/main.js"></script>
 <script src="js/contact.js"></script>
+
+<script>
+  // Script direct pour le modal
+  document.addEventListener('DOMContentLoaded', function() {
+    const modal = document.getElementById('service-modal');
+    const openBtn = document.getElementById('openModalBtn');
+    const closeBtn = document.getElementById('closeModalBtn');
+    const contactBtn = document.getElementById('modalContactBtn');
+    
+    if (openBtn) {
+      openBtn.onclick = function(e) {
+        e.preventDefault();
+        if (modal) modal.classList.add('active');
+        document.body.style.overflow = 'hidden';
+      };
+    }
+    
+    if (closeBtn) {
+      closeBtn.onclick = function() {
+        if (modal) modal.classList.remove('active');
+        document.body.style.overflow = '';
+      };
+    }
+    
+    if (contactBtn) {
+      contactBtn.onclick = function() {
+        if (modal) modal.classList.remove('active');
+        document.body.style.overflow = '';
+      };
+    }
+    
+    if (modal) {
+      modal.onclick = function(e) {
+        if (e.target === modal) {
+          modal.classList.remove('active');
+          document.body.style.overflow = '';
+        }
+      };
+    }
+    
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape' && modal && modal.classList.contains('active')) {
+        modal.classList.remove('active');
+        document.body.style.overflow = '';
+      }
+    });
+  });
+</script>
 
 </body>
 </html>
